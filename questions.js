@@ -1,666 +1,368 @@
+
 window.EXAMBRO_QUESTIONS = {
   "matematika": [
     {
       "q": "Hasil dari 25 + 13 adalah ....",
-      "options": [
-        "35",
-        "38",
-        "40",
-        "42"
-      ],
+      "options": ["36", "38", "40", "42"],
       "answer": 1,
       "explanation": "25 + 13 = 38."
     },
     {
-      "q": "Hasil dari 30 - 12 adalah ....",
-      "options": [
-        "16",
-        "17",
-        "18",
-        "20"
-      ],
+      "q": "Hasil dari 48 - 16 adalah ....",
+      "options": ["30", "31", "32", "34"],
       "answer": 2,
-      "explanation": "30 - 12 = 18."
+      "explanation": "48 - 16 = 32."
     },
     {
-      "q": "Isian yang tepat untuk 23 + .... = 45 adalah ....",
-      "options": [
-        "20",
-        "22",
-        "32",
-        "42"
-      ],
+      "q": "Ibu membeli 15 buah apel. Ayah membeli 12 buah apel. Jumlah apel mereka adalah ....",
+      "options": ["25", "26", "27", "28"],
+      "answer": 2,
+      "explanation": "15 + 12 = 27 buah apel."
+    },
+    {
+      "q": "Budi memiliki 35 kelereng. Sebanyak 12 kelereng diberikan kepada adiknya. Sisa kelereng Budi adalah ....",
+      "options": ["21", "22", "23", "24"],
+      "answer": 2,
+      "explanation": "35 - 12 = 23 kelereng."
+    },
+    {
+      "q": "Alat untuk mengukur panjang meja adalah ....",
+      "options": ["Timbangan", "Penggaris", "Termometer", "Jam"],
       "answer": 1,
-      "explanation": "45 - 23 = 22."
+      "explanation": "Penggaris digunakan untuk mengukur panjang benda."
     },
     {
-      "q": "Bentuk penjumlahan panjang dari 33 + 15 adalah ....",
-      "options": [
-        "(30 + 3) + (10 + 5)",
-        "(30 + 5) + (10 + 3)",
-        "(20 + 3) + (10 + 5)",
-        "(30 + 3) + (20 + 5)"
-      ],
+      "q": "Alat untuk mengukur panjang kain adalah ....",
+      "options": ["Meteran", "Timbangan", "Gelas ukur", "Jam dinding"],
       "answer": 0,
-      "explanation": "33 = 30 + 3 dan 15 = 10 + 5."
+      "explanation": "Meteran digunakan untuk mengukur panjang kain."
     },
     {
-      "q": "Hasil dari 60 - 35 adalah ....",
-      "options": [
-        "20",
-        "25",
-        "30",
-        "35"
-      ],
+      "q": "Alat untuk mengukur berat badan adalah ....",
+      "options": ["Penggaris", "Meteran", "Timbangan badan", "Jam"],
+      "answer": 2,
+      "explanation": "Berat badan diukur menggunakan timbangan badan."
+    },
+    {
+      "q": "Alat untuk menimbang beras adalah ....",
+      "options": ["Penggaris", "Timbangan", "Meteran", "Stopwatch"],
       "answer": 1,
-      "explanation": "60 - 35 = 25."
+      "explanation": "Timbangan digunakan untuk mengukur berat beras."
     },
     {
-      "q": "Jika .... - 12 = 26, maka bilangan yang tepat adalah ....",
-      "options": [
-        "36",
-        "38",
-        "40",
-        "42"
-      ],
+      "q": "Satuan panjang yang lebih besar dari sentimeter adalah ....",
+      "options": ["Meter", "Gram", "Kilogram", "Liter"],
+      "answer": 0,
+      "explanation": "Meter merupakan satuan panjang yang lebih besar daripada sentimeter."
+    },
+    {
+      "q": "1 meter sama dengan ... sentimeter.",
+      "options": ["10", "50", "100", "1.000"],
+      "answer": 2,
+      "explanation": "1 meter = 100 sentimeter."
+    },
+    {
+      "q": "3 meter sama dengan ... sentimeter.",
+      "options": ["30 cm", "100 cm", "200 cm", "300 cm"],
+      "answer": 3,
+      "explanation": "3 × 100 = 300 cm."
+    },
+    {
+      "q": "5 meter sama dengan ... sentimeter.",
+      "options": ["50 cm", "500 cm", "150 cm", "1.000 cm"],
       "answer": 1,
-      "explanation": "26 + 12 = 38."
+      "explanation": "5 × 100 = 500 cm."
     },
     {
-      "q": "Pak Budi memanen 78 buah durian. Keranjang pertama berisi 42 durian. Banyak durian di keranjang kedua adalah ....",
-      "options": [
-        "26",
-        "30",
-        "36",
-        "40"
-      ],
-      "answer": 2,
-      "explanation": "78 - 42 = 36 durian."
-    },
-    {
-      "q": "Ibu memiliki sejumlah donat. Setelah memberikan 5 donat kepada Nina, sisa donat Ibu 11. Kalimat matematika yang benar adalah ....",
-      "options": [
-        "□ + 5 = 11",
-        "□ - 5 = 11",
-        "11 - 5 = □",
-        "5 - □ = 11"
-      ],
+      "q": "200 cm sama dengan ... meter.",
+      "options": ["1 meter", "2 meter", "3 meter", "4 meter"],
       "answer": 1,
-      "explanation": "Jumlah awal dikurangi 5 sama dengan 11."
+      "explanation": "200 : 100 = 2 meter."
     },
     {
-      "q": "Bilangan yang tepat untuk mengisi .... + 36 = 62 adalah ....",
-      "options": [
-        "24",
-        "26",
-        "28",
-        "30"
-      ],
+      "q": "400 cm sama dengan ... meter.",
+      "options": ["2 meter", "3 meter", "4 meter", "5 meter"],
+      "answer": 2,
+      "explanation": "400 : 100 = 4 meter."
+    },
+    {
+      "q": "700 cm sama dengan ... meter.",
+      "options": ["5 meter", "6 meter", "7 meter", "8 meter"],
+      "answer": 2,
+      "explanation": "700 : 100 = 7 meter."
+    },
+    {
+      "q": "1 kilogram sama dengan ... gram.",
+      "options": ["10 gram", "100 gram", "500 gram", "1.000 gram"],
+      "answer": 3,
+      "explanation": "1 kg = 1.000 gram."
+    },
+    {
+      "q": "2 kg sama dengan ... gram.",
+      "options": ["200 gram", "500 gram", "2.000 gram", "3.000 gram"],
+      "answer": 2,
+      "explanation": "2 × 1.000 = 2.000 gram."
+    },
+    {
+      "q": "5 kg sama dengan ... gram.",
+      "options": ["500 gram", "1.000 gram", "4.000 gram", "5.000 gram"],
+      "answer": 3,
+      "explanation": "5 × 1.000 = 5.000 gram."
+    },
+    {
+      "q": "3.000 gram sama dengan ... kg.",
+      "options": ["1 kg", "2 kg", "3 kg", "4 kg"],
+      "answer": 2,
+      "explanation": "3.000 : 1.000 = 3 kg."
+    },
+    {
+      "q": "6.000 gram sama dengan ... kg.",
+      "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
+      "answer": 2,
+      "explanation": "6.000 : 1.000 = 6 kg."
+    },
+    {
+      "q": "Panjang pita Siti 2 meter. Panjang pita Ani 3 meter. Jumlah panjang pita mereka adalah ....",
+      "options": ["4 meter", "5 meter", "6 meter", "7 meter"],
       "answer": 1,
-      "explanation": "62 - 36 = 26."
+      "explanation": "2 + 3 = 5 meter."
     },
     {
-      "q": "Selisih antara 83 dan 38 adalah ....",
-      "options": [
-        "35",
-        "40",
-        "45",
-        "55"
-      ],
-      "answer": 2,
-      "explanation": "83 - 38 = 45."
-    },
-    {
-      "q": "Hasil dari 45 + 29 adalah ....",
-      "options": [
-        "64",
-        "74",
-        "75",
-        "84"
-      ],
+      "q": "Panjang tali 8 meter. Dipotong 3 meter. Sisa tali adalah ....",
+      "options": ["4 meter", "5 meter", "6 meter", "7 meter"],
       "answer": 1,
-      "explanation": "45 + 29 = 74."
+      "explanation": "8 - 3 = 5 meter."
     },
     {
-      "q": "Jika 7 + □ = 15, maka nilai □ adalah ....",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "9"
-      ],
+      "q": "Tinggi pohon 500 cm. Tinggi tiang 300 cm. Selisih tinggi keduanya adalah ....",
+      "options": ["100 cm", "150 cm", "200 cm", "300 cm"],
       "answer": 2,
-      "explanation": "15 - 7 = 8."
+      "explanation": "500 - 300 = 200 cm."
     },
     {
-      "q": "Kalimat matematika dari \"Delapan belas dikurangi enam sama dengan dua belas\" adalah ....",
-      "options": [
-        "18 + 6 = 12",
-        "18 - 6 = 12",
-        "12 - 6 = 18",
-        "6 - 18 = 12"
-      ],
+      "q": "Panjang meja 120 cm dan panjang kursi 80 cm. Jumlah panjangnya adalah ....",
+      "options": ["180 cm", "190 cm", "200 cm", "210 cm"],
+      "answer": 2,
+      "explanation": "120 + 80 = 200 cm."
+    },
+    {
+      "q": "Ibu membeli 2 kg gula dan 3 kg beras. Jumlah berat belanjaan tersebut adalah ....",
+      "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
       "answer": 1,
-      "explanation": "Delapan belas dikurangi enam ditulis 18 - 6 = 12."
+      "explanation": "2 + 3 = 5 kg."
     },
     {
-      "q": "Hasil dari 5 × 4 adalah ....",
-      "options": [
-        "15",
-        "20",
-        "25",
-        "30"
-      ],
+      "q": "Ayah memiliki 10 kg beras. Sebanyak 4 kg dimasak. Sisa beras adalah ....",
+      "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
+      "answer": 2,
+      "explanation": "10 - 4 = 6 kg."
+    },
+    {
+      "q": "Berat semangka 5 kg. Berat melon 3 kg. Selisih berat keduanya adalah ....",
+      "options": ["1 kg", "2 kg", "3 kg", "4 kg"],
       "answer": 1,
-      "explanation": "5 × 4 = 20."
+      "explanation": "5 - 3 = 2 kg."
     },
     {
-      "q": "Hasil dari 36 : 6 adalah ....",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "8"
-      ],
-      "answer": 2,
-      "explanation": "36 : 6 = 6."
-    },
-    {
-      "q": "Hasil dari 12 + 8 adalah ....",
-      "options": [
-        "18",
-        "19",
-        "20",
-        "21"
-      ],
-      "answer": 2,
-      "explanation": "12 + 8 = 20."
-    },
-    {
-      "q": "Bilangan yang tepat untuk 30 - .... = 10 adalah ....",
-      "options": [
-        "10",
-        "15",
-        "20",
-        "25"
-      ],
-      "answer": 2,
-      "explanation": "30 - 20 = 10."
-    },
-    {
-      "q": "Bilangan yang tepat untuk .... - 5 = 15 adalah ....",
-      "options": [
-        "10",
-        "15",
-        "20",
-        "25"
-      ],
-      "answer": 2,
-      "explanation": "15 + 5 = 20."
-    },
-    {
-      "q": "Hasil dari 4 × 6 adalah ....",
-      "options": [
-        "18",
-        "20",
-        "24",
-        "28"
-      ],
-      "answer": 2,
-      "explanation": "4 × 6 = 24."
-    },
-    {
-      "q": "Hasil dari 20 : 4 adalah ....",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "8"
-      ],
+      "q": "Ibu membeli 2.000 gram tepung dan 1.000 gram gula. Jumlah beratnya adalah ....",
+      "options": ["2.000 gram", "3.000 gram", "4.000 gram", "5.000 gram"],
       "answer": 1,
-      "explanation": "20 : 4 = 5."
+      "explanation": "2.000 + 1.000 = 3.000 gram."
     },
     {
-      "q": "Hasil penjumlahan dari 54 + 29 adalah ....",
-      "options": [
-        "73",
-        "82",
-        "83",
-        "84"
-      ],
-      "answer": 2,
-      "explanation": "54 + 29 = 83."
-    },
-    {
-      "q": "Nilai □ pada □ + 48 = 84 adalah ....",
-      "options": [
-        "26",
-        "36",
-        "46",
-        "56"
-      ],
+      "q": "Berat ayam 4 kg. Berat bebek 2 kg. Selisih berat keduanya adalah ....",
+      "options": ["1 kg", "2 kg", "3 kg", "4 kg"],
       "answer": 1,
-      "explanation": "84 - 48 = 36."
+      "explanation": "4 - 2 = 2 kg."
     },
     {
-      "q": "Kalimat matematika dari \"Enam puluh dikurangi tiga puluh lima\" adalah ....",
-      "options": [
-        "60 + 35 = 25",
-        "60 - 35 = 25",
-        "35 - 60 = 25",
-        "60 - 25 = 35"
-      ],
-      "answer": 1,
-      "explanation": "Enam puluh dikurangi tiga puluh lima ditulis 60 - 35 = 25."
-    },
-    {
-      "q": "Jika 80 - .... = 45, maka bilangan yang tepat adalah ....",
-      "options": [
-        "25",
-        "30",
-        "35",
-        "40"
-      ],
+      "q": "Rina mempunyai 5 kg mangga. Ia membeli lagi 2 kg mangga. Jumlah mangga Rina sekarang adalah ....",
+      "options": ["5 kg", "6 kg", "7 kg", "8 kg"],
       "answer": 2,
-      "explanation": "80 - 45 = 35."
-    },
-    {
-      "q": "Hasil dari 38 + 16 adalah ....",
-      "options": [
-        "44",
-        "52",
-        "54",
-        "56"
-      ],
-      "answer": 2,
-      "explanation": "38 + 16 = 54."
-    },
-    {
-      "q": "Dayu memiliki 15 kelereng. Setelah memberikan 7 kelereng kepada adiknya, berapa sisa kelereng Dayu?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "9"
-      ],
-      "answer": 2,
-      "explanation": "15 - 7 = 8 kelereng."
-    },
-    {
-      "q": "Sebuah kotak berisi beberapa pensil. Jika pensil dibagi menjadi 4 kelompok sama banyak dan setiap kelompok berisi 6 pensil, jumlah seluruh pensil adalah ....",
-      "options": [
-        "18",
-        "20",
-        "24",
-        "28"
-      ],
-      "answer": 2,
-      "explanation": "4 × 6 = 24 pensil."
-    },
-    {
-      "q": "Budi dan Siti mengumpulkan 28 daun kering. Jika Budi mengumpulkan 12 daun, banyak daun yang dikumpulkan Siti adalah ....",
-      "options": [
-        "14",
-        "15",
-        "16",
-        "18"
-      ],
-      "answer": 2,
-      "explanation": "28 - 12 = 16 daun."
-    },
-    {
-      "q": "Ibu membeli 3 ikat rambutan. Setiap ikat berisi 8 buah rambutan. Jumlah seluruh rambutan adalah ....",
-      "options": [
-        "18",
-        "21",
-        "24",
-        "27"
-      ],
-      "answer": 2,
-      "explanation": "3 × 8 = 24 rambutan."
-    },
-    {
-      "q": "Di taman bermain terdapat beberapa anak. Kemudian, 5 anak pulang. Sekarang tersisa 11 anak. Jumlah anak mula-mula adalah ....",
-      "options": [
-        "14",
-        "15",
-        "16",
-        "17"
-      ],
-      "answer": 2,
-      "explanation": "11 + 5 = 16 anak."
+      "explanation": "5 + 2 = 7 kg."
     }
   ],
+
   "pjok": [
     {
-      "q": "Sebelum melakukan olahraga, sebaiknya kita melakukan ....",
-      "options": [
-        "Tidur",
-        "Pemanasan",
-        "Makan",
-        "Duduk"
-      ],
-      "answer": 1,
-      "explanation": "Pemanasan membantu mempersiapkan tubuh sebelum olahraga."
-    },
-    {
-      "q": "Gerakan berjalan dan berlari termasuk gerak ....",
-      "options": [
-        "Lokomotor",
-        "Nonlokomotor",
-        "Diam",
-        "Istirahat"
-      ],
+      "q": "Gerakan manipulatif adalah gerakan yang menggunakan bantuan ....",
+      "options": ["Benda atau alat", "Mata saja", "Rambut", "Kepala saja"],
       "answer": 0,
-      "explanation": "Gerak lokomotor adalah gerak berpindah tempat."
+      "explanation": "Gerakan manipulatif adalah gerakan yang melibatkan benda atau alat."
     },
     {
-      "q": "Contoh gerak lokomotor adalah ....",
-      "options": [
-        "Membungkuk",
-        "Memutar badan",
-        "Melompat",
-        "Mengayunkan tangan di tempat"
-      ],
+      "q": "Contoh gerakan manipulatif dalam sepak bola adalah ....",
+      "options": ["Tidur", "Menendang bola", "Duduk", "Berjalan santai"],
+      "answer": 1,
+      "explanation": "Menendang bola merupakan gerakan manipulatif."
+    },
+    {
+      "q": "Gerakan menendang bola menggunakan ....",
+      "options": ["Tangan", "Kepala", "Kaki", "Siku"],
       "answer": 2,
-      "explanation": "Melompat merupakan gerak berpindah tempat."
+      "explanation": "Menendang bola dilakukan menggunakan kaki."
     },
     {
-      "q": "Gerakan membungkukkan badan termasuk gerak ....",
-      "options": [
-        "Lokomotor",
-        "Nonlokomotor",
-        "Berlari",
-        "Melompat"
-      ],
+      "q": "Gerakan menghentikan bola dalam sepak bola disebut ....",
+      "options": ["Menangkap bola", "Mengontrol bola", "Memukul bola", "Melompat"],
       "answer": 1,
-      "explanation": "Gerak nonlokomotor dilakukan tanpa berpindah tempat."
+      "explanation": "Mengontrol bola adalah gerakan menghentikan atau menguasai bola."
     },
     {
-      "q": "Alat yang digunakan untuk bermain sepak bola adalah ....",
-      "options": [
-        "Raket",
-        "Bola",
-        "Tongkat",
-        "Kok"
-      ],
+      "q": "Saat bermain sepak bola, bola digiring dengan cara ....",
+      "options": ["Menendang bola perlahan sambil berjalan atau berlari", "Memegang bola dengan tangan", "Melempar bola ke atas", "Memukul bola dengan tongkat"],
+      "answer": 0,
+      "explanation": "Menggiring bola dilakukan dengan sentuhan kaki sambil bergerak."
+    },
+    {
+      "q": "Tujuan menggiring bola adalah ....",
+      "options": ["Membawa bola menuju tempat yang diinginkan", "Membuang bola", "Mengambil bola dengan tangan", "Menghentikan permainan"],
+      "answer": 0,
+      "explanation": "Menggiring bola bertujuan membawa bola ke tempat yang diinginkan."
+    },
+    {
+      "q": "Menendang bola ke arah teman disebut ....",
+      "options": ["Mengoper bola", "Menangkap bola", "Memukul bola", "Melompat"],
+      "answer": 0,
+      "explanation": "Mengoper bola berarti memberikan bola kepada teman."
+    },
+    {
+      "q": "Menendang bola ke arah gawang bertujuan untuk ....",
+      "options": ["Mengoper bola", "Mencetak gol", "Menghentikan bola", "Mengambil bola"],
       "answer": 1,
-      "explanation": "Sepak bola dimainkan menggunakan bola."
+      "explanation": "Menendang bola ke gawang bertujuan mencetak gol."
+    },
+    {
+      "q": "Bagian kaki yang dapat digunakan untuk menendang bola adalah ....",
+      "options": ["Kaki bagian dalam dan punggung kaki", "Lutut saja", "Betis saja", "Paha saja"],
+      "answer": 0,
+      "explanation": "Kaki bagian dalam dan punggung kaki dapat digunakan untuk menendang bola."
+    },
+    {
+      "q": "Saat menerima operan bola, sebaiknya kita ....",
+      "options": ["Membiarkan bola lewat", "Mengontrol bola", "Menutup mata", "Berlari menjauh"],
+      "answer": 1,
+      "explanation": "Bola perlu dikontrol agar tidak mudah direbut lawan."
+    },
+    {
+      "q": "Gerakan menangkap bola biasanya dilakukan menggunakan ....",
+      "options": ["Kaki", "Tangan", "Lutut", "Bahu"],
+      "answer": 1,
+      "explanation": "Menangkap bola dilakukan menggunakan kedua tangan."
+    },
+    {
+      "q": "Saat menangkap bola, kedua tangan sebaiknya ....",
+      "options": ["Disembunyikan", "Siap menerima bola", "Dimasukkan ke saku", "Diletakkan di belakang badan"],
+      "answer": 1,
+      "explanation": "Kedua tangan harus siap menerima bola agar mudah ditangkap."
     },
     {
       "q": "Permainan sepak bola dimainkan menggunakan ....",
-      "options": [
-        "Tangan",
-        "Kepala saja",
-        "Kaki",
-        "Lutut saja"
-      ],
-      "answer": 2,
-      "explanation": "Pemain sepak bola umumnya memainkan bola dengan kaki."
-    },
-    {
-      "q": "Jumlah pemain inti dalam satu tim sepak bola adalah ....",
-      "options": [
-        "5 orang",
-        "6 orang",
-        "10 orang",
-        "11 orang"
-      ],
-      "answer": 3,
-      "explanation": "Satu tim sepak bola terdiri dari 11 pemain inti."
-    },
-    {
-      "q": "Permainan bola voli dilakukan dengan cara ....",
-      "options": [
-        "Menendang bola",
-        "Memukul bola melewati net",
-        "Melempar bola ke gawang",
-        "Memukul bola dengan raket"
-      ],
-      "answer": 1,
-      "explanation": "Bola dimainkan dengan memukulnya melewati net."
-    },
-    {
-      "q": "Dalam permainan bola basket, bola dimasukkan ke dalam ....",
-      "options": [
-        "Gawang",
-        "Keranjang",
-        "Lubang",
-        "Kotak"
-      ],
-      "answer": 1,
-      "explanation": "Tujuan mencetak angka adalah memasukkan bola ke keranjang."
-    },
-    {
-      "q": "Gerakan memantulkan bola ke lantai dalam permainan bola basket disebut ....",
-      "options": [
-        "Menendang",
-        "Menggiring",
-        "Menyundul",
-        "Menangkap"
-      ],
-      "answer": 1,
-      "explanation": "Memantulkan bola sambil bergerak disebut menggiring (dribbling)."
-    },
-    {
-      "q": "Alat yang digunakan dalam permainan bulu tangkis adalah ....",
-      "options": [
-        "Raket",
-        "Tongkat",
-        "Pemukul kayu",
-        "Bola besar"
-      ],
+      "options": ["Bola", "Raket", "Tongkat", "Kok"],
       "answer": 0,
-      "explanation": "Bulu tangkis menggunakan raket."
+      "explanation": "Sepak bola adalah permainan yang menggunakan bola."
     },
     {
-      "q": "Benda yang dipukul dalam permainan bulu tangkis disebut ....",
-      "options": [
-        "Bola",
-        "Kok",
-        "Cakram",
-        "Peluru"
-      ],
+      "q": "Pemain sepak bola selain penjaga gawang biasanya memainkan bola dengan ....",
+      "options": ["Tangan", "Kaki", "Siku", "Lutut saja"],
       "answer": 1,
-      "explanation": "Benda yang dipukul dalam bulu tangkis disebut kok."
+      "explanation": "Pemain sepak bola memainkan bola terutama menggunakan kaki."
     },
     {
-      "q": "Saat berlari, pandangan mata sebaiknya ke arah ....",
-      "options": [
-        "Belakang",
-        "Bawah terus",
-        "Depan",
-        "Samping terus"
-      ],
-      "answer": 2,
-      "explanation": "Pandangan diarahkan ke depan saat berlari."
-    },
-    {
-      "q": "Gerakan melompat menggunakan kekuatan otot ....",
-      "options": [
-        "Kaki",
-        "Leher",
-        "Jari tangan",
-        "Telinga"
-      ],
+      "q": "Penjaga gawang dalam sepak bola bertugas ....",
+      "options": ["Menjaga gawang agar tidak kemasukan bola", "Menjadi wasit", "Menendang bola keluar terus", "Menjaga penonton"],
       "answer": 0,
-      "explanation": "Otot kaki berperan besar saat melompat."
+      "explanation": "Penjaga gawang bertugas menghalangi bola masuk ke gawang."
     },
     {
-      "q": "Agar tubuh sehat dan kuat, kita harus rajin ....",
-      "options": [
-        "Bermalas-malasan",
-        "Berolahraga",
-        "Begadang",
-        "Bermain gawai terus"
-      ],
+      "q": "Permainan kasti menggunakan alat berupa ....",
+      "options": ["Raket dan kok", "Tongkat pemukul dan bola kecil", "Sepatu roda", "Bola besar dan gawang"],
       "answer": 1,
-      "explanation": "Olahraga teratur membantu menjaga kesehatan tubuh."
+      "explanation": "Permainan kasti menggunakan bola kecil dan tongkat pemukul."
     },
     {
-      "q": "Setelah berolahraga, sebaiknya kita melakukan ....",
-      "options": [
-        "Pendinginan",
-        "Langsung tidur",
-        "Makan sebanyak-banyaknya",
-        "Berlari lebih cepat"
-      ],
+      "q": "Gerakan memukul bola kasti menggunakan ....",
+      "options": ["Tongkat pemukul", "Kaki", "Kepala", "Lutut"],
       "answer": 0,
-      "explanation": "Pendinginan membantu tubuh kembali ke kondisi istirahat."
+      "explanation": "Bola kasti dipukul menggunakan tongkat pemukul."
     },
     {
-      "q": "Salah satu manfaat olahraga adalah ....",
-      "options": [
-        "Tubuh menjadi lemah",
-        "Tubuh menjadi sehat",
-        "Mudah sakit",
-        "Cepat lelah"
-      ],
+      "q": "Sebelum memukul bola kasti, kita harus ....",
+      "options": ["Tidur", "Bersiap memegang alat pemukul", "Berlari ke rumah", "Duduk di tanah"],
       "answer": 1,
-      "explanation": "Olahraga membantu menjaga tubuh tetap sehat."
+      "explanation": "Pemain harus bersiap dan memegang alat pemukul dengan benar."
     },
     {
-      "q": "Makanan yang baik untuk kesehatan tubuh adalah ....",
-      "options": [
-        "Sayur dan buah",
-        "Permen saja",
-        "Keripik saja",
-        "Es krim saja"
-      ],
+      "q": "Tujuan memukul bola dalam permainan kasti adalah ....",
+      "options": ["Agar bola melambung atau bergerak jauh", "Agar bola diam", "Agar bola hilang", "Agar tongkat jatuh"],
       "answer": 0,
-      "explanation": "Sayur dan buah merupakan bagian dari pola makan sehat."
+      "explanation": "Memukul bola bertujuan mengarahkan bola agar sulit ditangkap lawan."
     },
     {
-      "q": "Kita sebaiknya mandi minimal ....",
-      "options": [
-        "Satu minggu sekali",
-        "Satu bulan sekali",
-        "Dua kali sehari",
-        "Satu tahun sekali"
-      ],
-      "answer": 2,
-      "explanation": "Pilihan yang dimaksud dalam soal adalah dua kali sehari."
-    },
-    {
-      "q": "Sebelum makan, kita harus ....",
-      "options": [
-        "Bermain",
-        "Mencuci tangan",
-        "Berlari",
-        "Tidur"
-      ],
+      "q": "Saat memukul bola kasti, pandangan mata sebaiknya ke arah ....",
+      "options": ["Langit", "Bola", "Penonton", "Belakang"],
       "answer": 1,
-      "explanation": "Mencuci tangan membantu menjaga kebersihan sebelum makan."
+      "explanation": "Mata harus melihat bola agar pukulan tepat sasaran."
     },
     {
-      "q": "Jika merasa haus setelah berolahraga, sebaiknya kita ....",
-      "options": [
-        "Minum air putih",
-        "Tidak minum",
-        "Minum minyak",
-        "Makan permen"
-      ],
+      "q": "Posisi tangan saat memegang alat pemukul kasti adalah ....",
+      "options": ["Memegang dengan kuat dan benar", "Dimasukkan ke saku", "Dibiarkan lemas", "Diletakkan di kepala"],
       "answer": 0,
-      "explanation": "Minum air putih membantu mengganti cairan tubuh."
+      "explanation": "Alat pemukul harus dipegang dengan kuat dan benar."
     },
     {
-      "q": "Saat bermain bersama teman, kita harus bersikap ....",
-      "options": [
-        "Curang",
-        "Sombong",
-        "Sportif",
-        "Marah-marah"
-      ],
-      "answer": 2,
-      "explanation": "Sportif berarti bermain jujur dan menghargai teman."
-    },
-    {
-      "q": "Jika teman terjatuh saat bermain, sebaiknya kita ....",
-      "options": [
-        "Menertawakan",
-        "Membiarkan",
-        "Menolongnya",
-        "Menjauhinya"
-      ],
-      "answer": 2,
-      "explanation": "Kita sebaiknya menolong teman yang terjatuh."
-    },
-    {
-      "q": "Gerakan melempar dan menangkap bola termasuk gerak ....",
-      "options": [
-        "Manipulatif",
-        "Istirahat",
-        "Diam",
-        "Tidur"
-      ],
+      "q": "Setelah memukul bola kasti, pemain biasanya ....",
+      "options": ["Berlari menuju tiang hinggap", "Duduk saja", "Tidur", "Pulang"],
       "answer": 0,
-      "explanation": "Gerak manipulatif melibatkan penguasaan benda seperti bola."
+      "explanation": "Setelah memukul bola, pemain berlari menuju tiang hinggap."
     },
     {
-      "q": "Contoh olahraga yang dilakukan di air adalah ....",
-      "options": [
-        "Sepak bola",
-        "Renang",
-        "Bola basket",
-        "Bulu tangkis"
-      ],
+      "q": "Gerakan melempar bola termasuk gerakan ....",
+      "options": ["Manipulatif", "Istirahat", "Diam", "Keseimbangan saja"],
+      "answer": 0,
+      "explanation": "Melempar bola merupakan gerakan manipulatif karena melibatkan benda."
+    },
+    {
+      "q": "Gerakan menangkap bola termasuk gerakan ....",
+      "options": ["Manipulatif", "Tidur", "Berjalan", "Duduk"],
+      "answer": 0,
+      "explanation": "Menangkap bola merupakan gerakan manipulatif."
+    },
+    {
+      "q": "Contoh gerakan manipulatif menggunakan bola adalah ....",
+      "options": ["Melempar dan menangkap bola", "Berdiri diam", "Membungkuk tanpa alat", "Berjalan biasa"],
+      "answer": 0,
+      "explanation": "Melempar dan menangkap bola termasuk gerakan manipulatif."
+    },
+    {
+      "q": "Tujuan utama gerakan manipulatif adalah ....",
+      "options": ["Menggerakkan atau mengendalikan benda", "Berdiam diri", "Tidur dengan nyenyak", "Menghindari semua permainan"],
+      "answer": 0,
+      "explanation": "Gerakan manipulatif bertujuan menguasai atau mengendalikan benda."
+    },
+    {
+      "q": "Ketika bermain sepak bola, kita harus ....",
+      "options": ["Bertengkar dengan teman", "Bekerja sama dengan teman", "Mendorong lawan", "Marah-marah"],
       "answer": 1,
-      "explanation": "Renang merupakan olahraga yang dilakukan di air."
+      "explanation": "Bekerja sama membuat permainan menjadi lebih baik."
     },
     {
-      "q": "Saat berenang, kita sebaiknya ....",
-      "options": [
-        "Berenang sendirian di tempat dalam",
-        "Berlari di pinggir kolam",
-        "Didampingi guru atau orang dewasa",
-        "Mendorong teman ke kolam"
-      ],
-      "answer": 2,
-      "explanation": "Berenang sebaiknya didampingi guru atau orang dewasa."
-    },
-    {
-      "q": "Sikap berdiri dengan satu kaki melatih ....",
-      "options": [
-        "Keseimbangan",
-        "Pendengaran",
-        "Penglihatan",
-        "Penciuman"
-      ],
+      "q": "Sebelum berolahraga, sebaiknya kita melakukan ....",
+      "options": ["Pemanasan", "Tidur", "Makan sebanyak-banyaknya", "Bermain HP"],
       "answer": 0,
-      "explanation": "Berdiri dengan satu kaki melatih keseimbangan."
+      "explanation": "Pemanasan membantu mempersiapkan tubuh sebelum olahraga."
     },
     {
-      "q": "Agar terhindar dari cedera saat olahraga, kita harus ....",
-      "options": [
-        "Bercanda saat bermain",
-        "Mengabaikan aturan",
-        "Melakukan pemanasan",
-        "Mendorong teman"
-      ],
-      "answer": 2,
-      "explanation": "Pemanasan membantu mengurangi risiko cedera."
-    },
-    {
-      "q": "Pakaian yang tepat digunakan saat olahraga adalah ....",
-      "options": [
-        "Pakaian olahraga",
-        "Pakaian tidur",
-        "Seragam pesta",
-        "Jas hujan"
-      ],
+      "q": "Agar permainan berjalan dengan baik, kita harus menaati ....",
+      "options": ["Aturan permainan", "Keinginan sendiri", "Perintah teman saja", "Kemauan lawan"],
       "answer": 0,
-      "explanation": "Gunakan pakaian olahraga yang nyaman."
+      "explanation": "Aturan permainan harus ditaati agar permainan berjalan tertib."
     },
     {
-      "q": "Salah satu contoh sikap sportif dalam permainan adalah ....",
-      "options": [
-        "Tidak mau kalah",
-        "Mengakui kekalahan",
-        "Curang agar menang",
-        "Mengejek lawan"
-      ],
-      "answer": 1,
-      "explanation": "Mengakui kekalahan merupakan sikap sportif."
+      "q": "Setelah selesai berolahraga, sebaiknya kita melakukan ....",
+      "options": ["Pendinginan", "Langsung tidur di lapangan", "Berlari terus", "Bertengkar"],
+      "answer": 0,
+      "explanation": "Pendinginan membantu tubuh kembali rileks setelah berolahraga."
     }
   ]
 };
