@@ -1,17 +1,18 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2563eb">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EXAMBRO AEP — Examination System</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="EXAMBRO AEP">
-        <span class="brand-mark">E</span><span>EXAM<span class="brand-blue">BRO</span><small>AEP EXAMINATION SYSTEM</small></span>
+      <a href="#" class="brand">
+        <span class="brand-mark">E</span>
+        <span>EXAMBRO<span class="brand-blue">AEP</span><small>EXAMINATION SYSTEM</small></span>
       </a>
       <span class="top-pill"><i></i> Sistem latihan</span>
     </header>
@@ -41,43 +42,100 @@
           <h1>Mau belajar <span>apa hari ini?</span></h1>
           <p class="muted">Pilih salah satu mata pelajaran untuk memulai ujian latihan.</p>
         </div>
-        <div class="welcome-strip"><div class="avatar" id="student-avatar">A</div><div><small>SELAMAT DATANG</small><strong id="welcome-name">Peserta</strong><span id="welcome-class">Kelas —</span></div><button id="change-identity" class="text-button">Ubah identitas</button></div>
+
+        <div class="welcome-strip">
+          <div class="avatar" id="student-avatar">A</div>
+          <div>
+            <small>SELAMAT DATANG</small>
+            <strong id="welcome-name">Peserta</strong>
+            <span id="welcome-class">Kelas —</span>
+          </div>
+          <button id="change-identity" class="text-button">Ubah identitas</button>
+        </div>
+
         <div class="subject-grid">
           <article class="subject-card math-card">
-            <div class="subject-art math-art"><span>∑</span><b>+</b><i>×</i></div>
-            <div class="subject-meta"><span class="subject-tag">MATA PELAJARAN 01</span><span class="subject-icon">✎</span></div>
-            <h2>Matematika</h2><p>Latih kemampuan berhitung, penjumlahan, pengurangan, dan soal cerita.</p>
-            <div class="subject-stats"><span>◷ 50 menit</span><span>▤ 30 soal</span></div>
-            <button class="btn btn-primary btn-full start-subject" data-subject="matematika">Pilih Matematika <span>→</span></button>
+            <div class="subject-art math-art">
+              <span>🌱</span><b>☀</b><i>♧</i>
+            </div>
+            <div class="subject-meta">
+              <span class="subject-tag">MATA PELAJARAN 01</span>
+              <span class="subject-icon">✎</span>
+            </div>
+            <h2>IPAS</h2>
+            <p>Pelajari ekosistem, hubungan antarmakhluk hidup, dan sumber energi.</p>
+            <div class="subject-stats">
+              <span>◷ 50 menit</span>
+              <span>▤ 31 soal</span>
+            </div>
+            <button class="btn btn-primary btn-full start-subject" data-subject="ipas">
+              Pilih IPAS <span>→</span>
+            </button>
           </article>
+
           <article class="subject-card pjok-card">
-            <div class="subject-art pjok-art"><span>⚽</span><b>↗</b><i>✦</i></div>
-            <div class="subject-meta"><span class="subject-tag">MATA PELAJARAN 02</span><span class="subject-icon">⌁</span></div>
-            <h2>PJOK</h2><p>Uji pengetahuan tentang olahraga, kebugaran, kesehatan, dan sikap sportif.</p>
-            <div class="subject-stats"><span>◷ 50 menit</span><span>▤ 30 soal</span></div>
-            <button class="btn btn-primary btn-full start-subject" data-subject="pjok">Pilih PJOK <span>→</span></button>
+            <div class="subject-art pjok-art">
+              <span>🎮</span><b>↗</b><i>✦</i>
+            </div>
+            <div class="subject-meta">
+              <span class="subject-tag">MATA PELAJARAN 02</span>
+              <span class="subject-icon">⌁</span>
+            </div>
+            <h2>Bahasa Sunda</h2>
+            <p>Uji pengetahuan tentang kaulinan tradisional dan hemat énergi.</p>
+            <div class="subject-stats">
+              <span>◷ 50 menit</span>
+              <span>▤ 30 soal</span>
+            </div>
+            <button class="btn btn-primary btn-full start-subject" data-subject="sunda">
+              Pilih Bahasa Sunda <span>→</span>
+            </button>
           </article>
         </div>
       </section>
 
       <section id="screen-exam" class="screen">
         <div class="exam-top">
-          <div><span class="eyebrow">RUANG UJIAN</span><h1 id="exam-title">Matematika</h1><p class="muted" id="exam-student">Peserta · Kelas</p></div>
-          <div class="timer-card"><small>SISA WAKTU</small><strong id="timer">50:00</strong><span>Waktu berjalan otomatis</span></div>
+          <div>
+            <span class="eyebrow">RUANG UJIAN</span>
+            <h1 id="exam-title">IPAS</h1>
+            <p class="muted" id="exam-student">Peserta · Kelas</p>
+          </div>
+          <div class="timer-card">
+            <small>SISA WAKTU</small>
+            <strong id="timer">50:00</strong>
+            <span>Waktu berjalan otomatis</span>
+          </div>
         </div>
+
         <div class="exam-layout">
           <article class="panel question-panel">
-            <div class="question-head"><span id="question-count">SOAL 1 DARI 30</span><button id="mark-doubt" class="mark-btn">☆ Tandai ragu-ragu</button></div>
+            <div class="question-head">
+              <span id="question-count">SOAL 1 DARI 31</span>
+              <button id="mark-doubt" class="mark-btn">☆ Tandai ragu-ragu</button>
+            </div>
             <div class="progress-track"><span id="progress-fill"></span></div>
             <h2 id="question-text">Memuat soal...</h2>
             <div id="answer-options" class="answer-list"></div>
-            <div class="question-footer"><button id="prev-question" class="btn btn-outline">← Sebelumnya</button><button id="next-question" class="btn btn-primary">Selanjutnya →</button></div>
+            <div class="question-footer">
+              <button id="prev-question" class="btn btn-outline">← Sebelumnya</button>
+              <button id="next-question" class="btn btn-primary">Selanjutnya →</button>
+            </div>
           </article>
+
           <aside class="panel question-nav">
-            <h3>Navigasi soal</h3><p class="muted small">Pilih nomor untuk berpindah soal.</p>
+            <h3>Navigasi soal</h3>
+            <p class="muted small">Pilih nomor untuk berpindah soal.</p>
             <div id="question-numbers" class="number-grid"></div>
-            <div class="legend"><span><i class="legend-answered"></i> Dijawab</span><span><i class="legend-doubt"></i> Ragu-ragu</span><span><i class="legend-empty"></i> Belum dijawab</span></div>
-            <div class="nav-summary"><div><strong id="answered-count">0</strong><small>Dijawab</small></div><div><strong id="unanswered-count">30</strong><small>Belum</small></div></div>
+            <div class="legend">
+              <span><i class="legend-answered"></i> Dijawab</span>
+              <span><i class="legend-doubt"></i> Ragu-ragu</span>
+              <span><i class="legend-empty"></i> Belum dijawab</span>
+            </div>
+            <div class="nav-summary">
+              <div><strong id="answered-count">0</strong><small>Dijawab</small></div>
+              <div><strong id="unanswered-count">31</strong><small>Belum</small></div>
+            </div>
             <button id="finish-exam" class="btn btn-danger btn-full">Selesaikan ujian</button>
           </aside>
         </div>
@@ -85,9 +143,18 @@
 
       <section id="screen-result" class="screen">
         <div class="result-wrap">
-          <div class="result-check">✓</div><span class="eyebrow">SESI LATIHAN SELESAI</span>
-          <h1 id="result-greeting">Kerja bagus!</h1><p class="muted">Kamu telah menyelesaikan latihan. Berikut hasil yang kamu dapatkan.</p>
-          <div class="score-card"><small>NILAI AKHIR</small><strong id="result-score">100</strong><span id="result-subject">Matematika</span><div class="score-track"><i id="score-fill"></i></div></div>
+          <div class="result-check">✓</div>
+          <span class="eyebrow">SESI LATIHAN SELESAI</span>
+          <h1 id="result-greeting">Kerja bagus!</h1>
+          <p class="muted">Kamu telah menyelesaikan latihan. Berikut hasil yang kamu dapatkan.</p>
+
+          <div class="score-card">
+            <small>NILAI AKHIR</small>
+            <strong id="result-score">100</strong>
+            <span id="result-subject">IPAS</span>
+            <div class="score-track"><i id="score-fill"></i></div>
+          </div>
+
           <div class="result-details">
             <div><small>NAMA PESERTA</small><strong id="result-name">—</strong></div>
             <div><small>KELAS</small><strong id="result-class">—</strong></div>
@@ -96,23 +163,66 @@
             <div><small>DURASI PENGERJAAN</small><strong id="result-duration">—</strong></div>
             <div><small>PELANGGARAN</small><strong id="result-violations">0 kali</strong></div>
           </div>
-          <div class="review-panel panel"><div class="review-heading"><div><h2>Pembahasan soal</h2><p class="muted small">Pelajari kembali jawabanmu.</p></div><span id="review-total" class="review-count">30 soal</span></div><div id="review-list"></div></div>
+
+          <div class="review-panel panel">
+            <div class="review-heading">
+              <div>
+                <h2>Pembahasan soal</h2>
+                <p class="muted small">Pelajari kembali jawabanmu.</p>
+              </div>
+              <span id="review-total" class="review-count">31 soal</span>
+            </div>
+            <div id="review-list"></div>
+          </div>
+
           <button id="back-home" class="btn btn-primary btn-full">Kembali ke awal ↗</button>
         </div>
       </section>
     </main>
+
     <footer>© 2026 <strong>AEP</strong> · EXAMBRO Examination System</footer>
   </div>
 
-  <div id="confirm-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
-    <div class="modal-card"><div class="modal-symbol">!</div><span class="eyebrow">KONFIRMASI UJIAN</span><h2 id="confirm-title">Sudah siap mengerjakan soal?</h2><p id="confirm-description">Ujian berlangsung selama 50 menit. Pastikan kamu siap sebelum memulai.</p><div class="rules-box"><strong>Peraturan ujian</strong><ul><li>Jangan berpindah tab atau meninggalkan halaman ujian.</li><li>Jangan keluar dari mode layar penuh.</li><li>Setiap pelanggaran akan mendapat peringatan.</li><li>Pada pelanggaran ke-3, ujian dikumpulkan otomatis.</li></ul></div><p class="modal-note">Mode layar penuh akan diminta oleh browser. Sistem ini mendeteksi beberapa perilaku, tetapi tidak dapat mengunci perangkat sepenuhnya.</p><div class="modal-actions"><button id="cancel-start" class="btn btn-outline">Kembali</button><button id="confirm-start" class="btn btn-primary">Iya, mulai ujian</button></div></div>
+  <div id="confirm-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-symbol">!</div>
+      <span class="eyebrow">KONFIRMASI UJIAN</span>
+      <h2 id="confirm-title">Sudah siap mengerjakan soal?</h2>
+      <p id="confirm-description">Ujian berlangsung selama 50 menit. Pastikan kamu siap sebelum memulai.</p>
+      <strong>Peraturan ujian</strong>
+      <div class="rules-box">
+        <ul>
+          <li>Jangan berpindah tab atau meninggalkan halaman ujian.</li>
+          <li>Jangan keluar dari mode layar penuh.</li>
+          <li>Setiap pelanggaran akan mendapat peringatan.</li>
+          <li>Pada pelanggaran ke-3, ujian dikumpulkan otomatis.</li>
+        </ul>
+      </div>
+      <p class="modal-note">Mode layar penuh akan diminta oleh browser. Sistem ini mendeteksi beberapa perilaku, tetapi tidak dapat mengunci perangkat sepenuhnya.</p>
+      <div class="modal-actions">
+        <button id="cancel-start" class="btn btn-outline">Kembali</button>
+        <button id="confirm-start" class="btn btn-primary">Iya, mulai ujian</button>
+      </div>
+    </div>
   </div>
 
-  <div id="warning-modal" class="modal hidden warning-modal" role="alertdialog" aria-modal="true" aria-labelledby="warning-title">
-    <div class="modal-card"><div class="warning-pulse">!</div><span class="eyebrow danger-text">PERINGATAN ANTI-CHEAT</span><h2 id="warning-title">Terdeteksi pelanggaran!</h2><p id="warning-message">Kamu terdeteksi meninggalkan halaman ujian.</p><div class="violation-count"><strong id="violation-number">1/3</strong><span>Jumlah pelanggaran</span></div><button id="ack-warning" class="btn btn-danger btn-full">IYA, SAYA MENGERTI</button></div>
+  <div id="warning-modal" class="modal hidden warning-modal">
+    <div class="modal-card">
+      <div class="warning-pulse">!</div>
+      <span class="eyebrow danger-text">PERINGATAN ANTI-CHEAT</span>
+      <h2 id="warning-title">Terdeteksi pelanggaran!</h2>
+      <p id="warning-message">Kamu terdeteksi meninggalkan halaman ujian.</p>
+      <div class="violation-count">
+        <strong id="violation-number">1/3</strong>
+        <span>Jumlah pelanggaran</span>
+      </div>
+      <button id="ack-warning" class="btn btn-danger btn-full">IYA, SAYA MENGERTI</button>
+    </div>
   </div>
-  <audio id="warning-audio" src="peringatan.mp3" preload="auto" loop></audio>
-  <script src="questions.js"></script>
-  <script src="script.js"></script>
+
+  <audio id="warning-audio" preload="auto"></audio>
+
+  <script src="Questions.js"></script>
+  <script src="Script.js"></script>
 </body>
 </html>
