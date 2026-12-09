@@ -1,368 +1,374 @@
 
 window.EXAMBRO_QUESTIONS = {
-  "matematika": [
+  "ipas": [
     {
-      "q": "Hasil dari 25 + 13 adalah ....",
-      "options": ["36", "38", "40", "42"],
+      "q": "Apa yang dimaksud dengan individu dalam ekosistem?",
+      "options": ["Sekumpulan makhluk hidup", "Satu makhluk hidup", "Tempat tinggal hewan", "Hubungan antarmakhluk hidup"],
       "answer": 1,
-      "explanation": "25 + 13 = 38."
+      "explanation": "Individu adalah satu makhluk hidup, misalnya seekor kucing atau satu pohon."
     },
     {
-      "q": "Hasil dari 48 - 16 adalah ....",
-      "options": ["30", "31", "32", "34"],
+      "q": "Tempat tinggal suatu makhluk hidup disebut ....",
+      "options": ["Populasi", "Komunitas", "Habitat", "Ekosistem"],
       "answer": 2,
-      "explanation": "48 - 16 = 32."
+      "explanation": "Habitat adalah tempat tinggal alami suatu makhluk hidup."
     },
     {
-      "q": "Ibu membeli 15 buah apel. Ayah membeli 12 buah apel. Jumlah apel mereka adalah ....",
-      "options": ["25", "26", "27", "28"],
-      "answer": 2,
-      "explanation": "15 + 12 = 27 buah apel."
-    },
-    {
-      "q": "Budi memiliki 35 kelereng. Sebanyak 12 kelereng diberikan kepada adiknya. Sisa kelereng Budi adalah ....",
-      "options": ["21", "22", "23", "24"],
-      "answer": 2,
-      "explanation": "35 - 12 = 23 kelereng."
-    },
-    {
-      "q": "Alat untuk mengukur panjang meja adalah ....",
-      "options": ["Timbangan", "Penggaris", "Termometer", "Jam"],
+      "q": "Contoh individu adalah ....",
+      "options": ["Sekumpulan ikan", "Seekor kucing", "Hutan", "Sekumpulan pohon"],
       "answer": 1,
-      "explanation": "Penggaris digunakan untuk mengukur panjang benda."
+      "explanation": "Seekor kucing merupakan satu makhluk hidup sehingga disebut individu."
     },
     {
-      "q": "Alat untuk mengukur panjang kain adalah ....",
-      "options": ["Meteran", "Timbangan", "Gelas ukur", "Jam dinding"],
+      "q": "Tempat hidup ikan adalah ....",
+      "options": ["Udara", "Tanah", "Air", "Gurun"],
+      "answer": 2,
+      "explanation": "Ikan hidup di air, seperti sungai, danau, dan laut."
+    },
+    {
+      "q": "Hubungan antara dua makhluk hidup yang berbeda jenis disebut ....",
+      "options": ["Simbiosis", "Fotosintesis", "Adaptasi", "Respirasi"],
       "answer": 0,
-      "explanation": "Meteran digunakan untuk mengukur panjang kain."
+      "explanation": "Simbiosis adalah hubungan erat antara dua makhluk hidup yang berbeda jenis."
     },
     {
-      "q": "Alat untuk mengukur berat badan adalah ....",
-      "options": ["Penggaris", "Meteran", "Timbangan badan", "Jam"],
-      "answer": 2,
-      "explanation": "Berat badan diukur menggunakan timbangan badan."
-    },
-    {
-      "q": "Alat untuk menimbang beras adalah ....",
-      "options": ["Penggaris", "Timbangan", "Meteran", "Stopwatch"],
+      "q": "Simbiosis mutualisme adalah hubungan yang ....",
+      "options": ["Merugikan keduanya", "Menguntungkan keduanya", "Menguntungkan satu pihak saja", "Merugikan satu pihak"],
       "answer": 1,
-      "explanation": "Timbangan digunakan untuk mengukur berat beras."
+      "explanation": "Mutualisme adalah hubungan yang memberikan keuntungan bagi kedua makhluk hidup."
     },
     {
-      "q": "Satuan panjang yang lebih besar dari sentimeter adalah ....",
-      "options": ["Meter", "Gram", "Kilogram", "Liter"],
+      "q": "Contoh simbiosis mutualisme adalah ....",
+      "options": ["Benalu dan pohon mangga", "Lebah dan bunga", "Kutu dan kucing", "Anggrek dan pohon"],
+      "answer": 1,
+      "explanation": "Lebah memperoleh nektar, sedangkan bunga terbantu proses penyerbukannya."
+    },
+    {
+      "q": "Simbiosis komensalisme adalah hubungan yang ....",
+      "options": ["Keduanya dirugikan", "Keduanya diuntungkan", "Satu diuntungkan, lainnya tidak dirugikan", "Satu dirugikan, lainnya diuntungkan"],
+      "answer": 2,
+      "explanation": "Komensalisme menguntungkan satu pihak tanpa merugikan pihak lainnya."
+    },
+    {
+      "q": "Contoh simbiosis komensalisme adalah ....",
+      "options": ["Anggrek menempel pada pohon", "Kutu pada kucing", "Lebah dan bunga", "Benalu pada pohon"],
       "answer": 0,
-      "explanation": "Meter merupakan satuan panjang yang lebih besar daripada sentimeter."
+      "explanation": "Anggrek mendapat tempat hidup, sedangkan pohon yang ditempelinya tidak dirugikan."
     },
     {
-      "q": "1 meter sama dengan ... sentimeter.",
-      "options": ["10", "50", "100", "1.000"],
-      "answer": 2,
-      "explanation": "1 meter = 100 sentimeter."
-    },
-    {
-      "q": "3 meter sama dengan ... sentimeter.",
-      "options": ["30 cm", "100 cm", "200 cm", "300 cm"],
-      "answer": 3,
-      "explanation": "3 × 100 = 300 cm."
-    },
-    {
-      "q": "5 meter sama dengan ... sentimeter.",
-      "options": ["50 cm", "500 cm", "150 cm", "1.000 cm"],
+      "q": "Simbiosis parasitisme adalah hubungan yang ....",
+      "options": ["Saling menguntungkan", "Satu diuntungkan dan satu dirugikan", "Tidak saling berhubungan", "Keduanya tidak dirugikan"],
       "answer": 1,
-      "explanation": "5 × 100 = 500 cm."
+      "explanation": "Parasitisme menguntungkan satu makhluk hidup, tetapi merugikan makhluk hidup lainnya."
     },
     {
-      "q": "200 cm sama dengan ... meter.",
-      "options": ["1 meter", "2 meter", "3 meter", "4 meter"],
+      "q": "Contoh simbiosis parasitisme adalah ....",
+      "options": ["Kerbau dan burung jalak", "Lebah dan bunga", "Benalu dan pohon mangga", "Anggrek dan pohon"],
+      "answer": 2,
+      "explanation": "Benalu mengambil nutrisi dari pohon mangga sehingga pohon dirugikan."
+    },
+    {
+      "q": "Makhluk hidup yang membuat makanannya sendiri disebut ....",
+      "options": ["Konsumen", "Produsen", "Pengurai", "Predator"],
       "answer": 1,
-      "explanation": "200 : 100 = 2 meter."
+      "explanation": "Produsen adalah makhluk hidup yang dapat membuat makanannya sendiri."
     },
     {
-      "q": "400 cm sama dengan ... meter.",
-      "options": ["2 meter", "3 meter", "4 meter", "5 meter"],
+      "q": "Contoh produsen dalam ekosistem adalah ....",
+      "options": ["Rumput", "Harimau", "Kelinci", "Ular"],
+      "answer": 0,
+      "explanation": "Rumput dapat membuat makanan sendiri melalui fotosintesis."
+    },
+    {
+      "q": "Hewan pemakan tumbuhan disebut ....",
+      "options": ["Karnivora", "Omnivora", "Herbivora", "Predator"],
       "answer": 2,
-      "explanation": "400 : 100 = 4 meter."
+      "explanation": "Herbivora adalah hewan yang makanan utamanya tumbuhan."
     },
     {
-      "q": "700 cm sama dengan ... meter.",
-      "options": ["5 meter", "6 meter", "7 meter", "8 meter"],
-      "answer": 2,
-      "explanation": "700 : 100 = 7 meter."
-    },
-    {
-      "q": "1 kilogram sama dengan ... gram.",
-      "options": ["10 gram", "100 gram", "500 gram", "1.000 gram"],
-      "answer": 3,
-      "explanation": "1 kg = 1.000 gram."
-    },
-    {
-      "q": "2 kg sama dengan ... gram.",
-      "options": ["200 gram", "500 gram", "2.000 gram", "3.000 gram"],
-      "answer": 2,
-      "explanation": "2 × 1.000 = 2.000 gram."
-    },
-    {
-      "q": "5 kg sama dengan ... gram.",
-      "options": ["500 gram", "1.000 gram", "4.000 gram", "5.000 gram"],
-      "answer": 3,
-      "explanation": "5 × 1.000 = 5.000 gram."
-    },
-    {
-      "q": "3.000 gram sama dengan ... kg.",
-      "options": ["1 kg", "2 kg", "3 kg", "4 kg"],
-      "answer": 2,
-      "explanation": "3.000 : 1.000 = 3 kg."
-    },
-    {
-      "q": "6.000 gram sama dengan ... kg.",
-      "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
-      "answer": 2,
-      "explanation": "6.000 : 1.000 = 6 kg."
-    },
-    {
-      "q": "Panjang pita Siti 2 meter. Panjang pita Ani 3 meter. Jumlah panjang pita mereka adalah ....",
-      "options": ["4 meter", "5 meter", "6 meter", "7 meter"],
+      "q": "Hewan pemakan daging disebut ....",
+      "options": ["Herbivora", "Karnivora", "Omnivora", "Produsen"],
       "answer": 1,
-      "explanation": "2 + 3 = 5 meter."
+      "explanation": "Karnivora adalah hewan pemakan daging atau hewan lain."
     },
     {
-      "q": "Panjang tali 8 meter. Dipotong 3 meter. Sisa tali adalah ....",
-      "options": ["4 meter", "5 meter", "6 meter", "7 meter"],
-      "answer": 1,
-      "explanation": "8 - 3 = 5 meter."
-    },
-    {
-      "q": "Tinggi pohon 500 cm. Tinggi tiang 300 cm. Selisih tinggi keduanya adalah ....",
-      "options": ["100 cm", "150 cm", "200 cm", "300 cm"],
+      "q": "Contoh hewan omnivora adalah ....",
+      "options": ["Sapi", "Kambing", "Ayam", "Harimau"],
       "answer": 2,
-      "explanation": "500 - 300 = 200 cm."
+      "explanation": "Ayam termasuk omnivora karena dapat memakan tumbuhan dan hewan kecil."
     },
     {
-      "q": "Panjang meja 120 cm dan panjang kursi 80 cm. Jumlah panjangnya adalah ....",
-      "options": ["180 cm", "190 cm", "200 cm", "210 cm"],
+      "q": "Sumber energi utama bagi bumi adalah ....",
+      "options": ["Bulan", "Matahari", "Angin", "Air"],
+      "answer": 1,
+      "explanation": "Matahari merupakan sumber energi utama bagi kehidupan di bumi."
+    },
+    {
+      "q": "Energi listrik digunakan untuk menyalakan ....",
+      "options": ["Batu", "Lampu", "Tanah", "Pasir"],
+      "answer": 1,
+      "explanation": "Lampu menggunakan energi listrik untuk menghasilkan cahaya."
+    },
+    {
+      "q": "Salah satu cara menghemat energi listrik adalah ....",
+      "options": ["Menyalakan TV terus-menerus", "Mematikan lampu saat tidak digunakan", "Membiarkan kipas menyala", "Membuka kulkas terlalu lama"],
+      "answer": 1,
+      "explanation": "Mematikan lampu saat tidak diperlukan membantu mengurangi penggunaan listrik."
+    },
+    {
+      "q": "Saat siang hari, sebaiknya kita ....",
+      "options": ["Menyalakan semua lampu", "Memanfaatkan cahaya matahari", "Menyalakan televisi", "Membiarkan lampu menyala"],
+      "answer": 1,
+      "explanation": "Cahaya matahari dapat dimanfaatkan untuk menerangi ruangan pada siang hari."
+    },
+    {
+      "q": "Alat yang digunakan untuk mengubah energi listrik menjadi energi cahaya adalah ....",
+      "options": ["Kipas angin", "Lampu", "Setrika", "Kompor gas"],
+      "answer": 1,
+      "explanation": "Lampu mengubah energi listrik menjadi energi cahaya."
+    },
+    {
+      "q": "Kipas angin mengubah energi listrik menjadi energi ....",
+      "options": ["Gerak", "Bunyi saja", "Kimia", "Cahaya"],
+      "answer": 0,
+      "explanation": "Kipas angin menggunakan energi listrik untuk memutar baling-baling sehingga menghasilkan gerakan."
+    },
+    {
+      "q": "Energi yang berasal dari matahari disebut energi ....",
+      "options": ["Panas matahari", "Batu bara", "Minyak bumi", "Gas alam"],
+      "answer": 0,
+      "explanation": "Matahari menghasilkan energi panas dan cahaya."
+    },
+    {
+      "q": "Contoh sumber energi yang dapat diperbarui adalah ....",
+      "options": ["Batu bara", "Minyak bumi", "Matahari", "Bensin"],
       "answer": 2,
-      "explanation": "120 + 80 = 200 cm."
+      "explanation": "Energi matahari termasuk sumber energi terbarukan karena tersedia secara alami dan terus berulang."
     },
     {
-      "q": "Ibu membeli 2 kg gula dan 3 kg beras. Jumlah berat belanjaan tersebut adalah ....",
-      "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
+      "q": "Menghemat listrik dapat membantu ....",
+      "options": ["Memboroskan biaya", "Menjaga lingkungan", "Merusak alat elektronik", "Meningkatkan penggunaan listrik"],
       "answer": 1,
-      "explanation": "2 + 3 = 5 kg."
+      "explanation": "Menghemat listrik membantu mengurangi penggunaan sumber daya energi dan menjaga lingkungan."
     },
     {
-      "q": "Ayah memiliki 10 kg beras. Sebanyak 4 kg dimasak. Sisa beras adalah ....",
-      "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
+      "q": "Ketika keluar kamar, sebaiknya kita ....",
+      "options": ["Membiarkan lampu menyala", "Mematikan lampu", "Menyalakan televisi", "Membuka kulkas"],
+      "answer": 1,
+      "explanation": "Lampu sebaiknya dimatikan ketika ruangan tidak digunakan."
+    },
+    {
+      "q": "Alat elektronik yang tidak digunakan sebaiknya ....",
+      "options": ["Tetap dinyalakan", "Dimatikan", "Dibiarkan menyala semalaman", "Dinyalakan bersama-sama"],
+      "answer": 1,
+      "explanation": "Mematikan alat elektronik yang tidak digunakan merupakan kebiasaan hemat energi."
+    },
+    {
+      "q": "Matahari membantu tumbuhan melakukan ....",
+      "options": ["Fotosintesis", "Perburuan", "Penguapan saja", "Perkembangbiakan hewan"],
+      "answer": 0,
+      "explanation": "Tumbuhan membutuhkan cahaya matahari untuk melakukan fotosintesis."
+    },
+    {
+      "q": "Rantai makanan biasanya dimulai dari ....",
+      "options": ["Konsumen", "Produsen", "Pengurai", "Pemangsa"],
+      "answer": 1,
+      "explanation": "Rantai makanan biasanya dimulai dari produsen seperti tumbuhan."
+    },
+    {
+      "q": "Contoh kegiatan menghemat energi adalah ....",
+      "options": ["Menggunakan lampu seperlunya", "Menyalakan AC dengan pintu terbuka", "Membiarkan TV menyala", "Mengisi daya alat elektronik terus-menerus"],
+      "answer": 0,
+      "explanation": "Menggunakan lampu seperlunya membantu menghemat energi listrik."
+    },
+    {
+      "q": "Mengapa kita harus menghemat energi listrik?",
+      "options": ["Agar listrik cepat habis", "Agar energi tidak digunakan", "Agar penggunaan energi lebih bijak", "Agar semua alat menyala"],
       "answer": 2,
-      "explanation": "10 - 4 = 6 kg."
-    },
-    {
-      "q": "Berat semangka 5 kg. Berat melon 3 kg. Selisih berat keduanya adalah ....",
-      "options": ["1 kg", "2 kg", "3 kg", "4 kg"],
-      "answer": 1,
-      "explanation": "5 - 3 = 2 kg."
-    },
-    {
-      "q": "Ibu membeli 2.000 gram tepung dan 1.000 gram gula. Jumlah beratnya adalah ....",
-      "options": ["2.000 gram", "3.000 gram", "4.000 gram", "5.000 gram"],
-      "answer": 1,
-      "explanation": "2.000 + 1.000 = 3.000 gram."
-    },
-    {
-      "q": "Berat ayam 4 kg. Berat bebek 2 kg. Selisih berat keduanya adalah ....",
-      "options": ["1 kg", "2 kg", "3 kg", "4 kg"],
-      "answer": 1,
-      "explanation": "4 - 2 = 2 kg."
-    },
-    {
-      "q": "Rina mempunyai 5 kg mangga. Ia membeli lagi 2 kg mangga. Jumlah mangga Rina sekarang adalah ....",
-      "options": ["5 kg", "6 kg", "7 kg", "8 kg"],
-      "answer": 2,
-      "explanation": "5 + 2 = 7 kg."
+      "explanation": "Energi listrik perlu digunakan secara bijak agar tidak terjadi pemborosan."
     }
   ],
 
-  "pjok": [
+  "sunda": [
     {
-      "q": "Gerakan manipulatif adalah gerakan yang menggunakan bantuan ....",
-      "options": ["Benda atau alat", "Mata saja", "Rambut", "Kepala saja"],
-      "answer": 0,
-      "explanation": "Gerakan manipulatif adalah gerakan yang melibatkan benda atau alat."
-    },
-    {
-      "q": "Contoh gerakan manipulatif dalam sepak bola adalah ....",
-      "options": ["Tidur", "Menendang bola", "Duduk", "Berjalan santai"],
+      "q": "Kaulinan nyaéta ....",
+      "options": ["Kadaharan", "Kagiatan ulin", "Pakéan", "Pagawean"],
       "answer": 1,
-      "explanation": "Menendang bola merupakan gerakan manipulatif."
+      "explanation": "Kaulinan nyaéta kagiatan ulin atawa kagiatan pikeun ngahibur diri."
     },
     {
-      "q": "Gerakan menendang bola menggunakan ....",
-      "options": ["Tangan", "Kepala", "Kaki", "Siku"],
+      "q": "Conto kaulinan tradisional nyaéta ....",
+      "options": ["PlayStation", "Congklak", "Televisi", "Komputer"],
+      "answer": 1,
+      "explanation": "Congklak mangrupa salah sahiji kaulinan tradisional."
+    },
+    {
+      "q": "Kaulinan oray-orayan biasana dilakukeun ku ....",
+      "options": ["Sorangan", "Réréncangan", "Sasatoan", "Guru sorangan"],
+      "answer": 1,
+      "explanation": "Kaulinan oray-orayan biasana dilakukeun babarengan jeung babaturan."
+    },
+    {
+      "q": "Kaulinan congklak ngagunakeun ....",
+      "options": ["Bola", "Kelereng", "Papan jeung siki congklak", "Tali"],
       "answer": 2,
-      "explanation": "Menendang bola dilakukan menggunakan kaki."
+      "explanation": "Congklak dimaénkeun maké papan congklak jeung siki congklak."
     },
     {
-      "q": "Gerakan menghentikan bola dalam sepak bola disebut ....",
-      "options": ["Menangkap bola", "Mengontrol bola", "Memukul bola", "Melompat"],
+      "q": "Kaulinan sondah biasana ngagunakeun ....",
+      "options": ["Kapur", "Cai", "Kertas", "Daun"],
+      "answer": 0,
+      "explanation": "Kapur dipaké pikeun ngagambar kotak-kotak kaulinan sondah dina taneuh."
+    },
+    {
+      "q": "Kaulinan galah asin merlukeun ....",
+      "options": ["Lapangan", "Laut", "Dapur", "Kamar"],
+      "answer": 0,
+      "explanation": "Galah asin merlukeun lapangan pikeun tempat ulin."
+    },
+    {
+      "q": "Kaulinan sapintrong ngagunakeun ....",
+      "options": ["Bola", "Tali", "Batu", "Kai"],
       "answer": 1,
-      "explanation": "Mengontrol bola adalah gerakan menghentikan atau menguasai bola."
+      "explanation": "Sapintrong nyaéta kaulinan anu ngagunakeun tali pikeun diluncatan."
     },
     {
-      "q": "Saat bermain sepak bola, bola digiring dengan cara ....",
-      "options": ["Menendang bola perlahan sambil berjalan atau berlari", "Memegang bola dengan tangan", "Melempar bola ke atas", "Memukul bola dengan tongkat"],
-      "answer": 0,
-      "explanation": "Menggiring bola dilakukan dengan sentuhan kaki sambil bergerak."
+      "q": "Kaulinan tradisional kudu dilestarikeun supaya ....",
+      "options": ["Leungit", "Poho", "Teu dipikawanoh", "Teu leungit ku jaman"],
+      "answer": 3,
+      "explanation": "Kaulinan tradisional kudu dilestarikeun sangkan tetep dipikawanoh ku generasi saterusna."
     },
     {
-      "q": "Tujuan menggiring bola adalah ....",
-      "options": ["Membawa bola menuju tempat yang diinginkan", "Membuang bola", "Mengambil bola dengan tangan", "Menghentikan permainan"],
-      "answer": 0,
-      "explanation": "Menggiring bola bertujuan membawa bola ke tempat yang diinginkan."
+      "q": "Dina kaulinan kelompok urang kudu ....",
+      "options": ["Rék meunang sorangan", "Saling curang", "Gawé babarengan", "Ngaganggu babaturan"],
+      "answer": 2,
+      "explanation": "Dina kaulinan kelompok urang kudu gawé babarengan jeung silih tulungan."
     },
     {
-      "q": "Menendang bola ke arah teman disebut ....",
-      "options": ["Mengoper bola", "Menangkap bola", "Memukul bola", "Melompat"],
-      "answer": 0,
-      "explanation": "Mengoper bola berarti memberikan bola kepada teman."
-    },
-    {
-      "q": "Menendang bola ke arah gawang bertujuan untuk ....",
-      "options": ["Mengoper bola", "Mencetak gol", "Menghentikan bola", "Mengambil bola"],
+      "q": "Lamun éléh dina kaulinan, urang kudu ....",
+      "options": ["Ambek", "Narima kalayan ikhlas", "Nangis terus", "Curang"],
       "answer": 1,
-      "explanation": "Menendang bola ke gawang bertujuan mencetak gol."
+      "explanation": "Lamun éléh, urang kudu narima kalayan ikhlas jeung tetep sportif."
     },
     {
-      "q": "Bagian kaki yang dapat digunakan untuk menendang bola adalah ....",
-      "options": ["Kaki bagian dalam dan punggung kaki", "Lutut saja", "Betis saja", "Paha saja"],
+      "q": "Kaulinan anu ngagunakeun bola nyaéta ....",
+      "options": ["Sepak bola", "Congklak", "Sondah", "Oray-orayan"],
       "answer": 0,
-      "explanation": "Kaki bagian dalam dan punggung kaki dapat digunakan untuk menendang bola."
+      "explanation": "Sepak bola nyaéta kaulinan anu ngagunakeun bola."
     },
     {
-      "q": "Saat menerima operan bola, sebaiknya kita ....",
-      "options": ["Membiarkan bola lewat", "Mengontrol bola", "Menutup mata", "Berlari menjauh"],
+      "q": "Kaulinan barudak bisa dilakukeun di ....",
+      "options": ["Tempat anu aman", "Jalan raya anu rame", "Tempat bahaya", "Tengah jalan"],
+      "answer": 0,
+      "explanation": "Barudak kudu ulin di tempat anu aman sangkan henteu cilaka."
+    },
+    {
+      "q": "Sikep anu hadé nalika ulin nyaéta ....",
+      "options": ["Curang", "Sombong", "Silih hormat", "Ngabohong"],
+      "answer": 2,
+      "explanation": "Silih hormat ka babaturan mangrupa sikep anu hadé nalika ulin."
+    },
+    {
+      "q": "Kaulinan tradisional mangrupa warisan ....",
+      "options": ["Budaya", "Cuaca", "Kadaharan", "Pakasaban"],
+      "answer": 0,
+      "explanation": "Kaulinan tradisional mangrupa bagian tina warisan budaya."
+    },
+    {
+      "q": "Kaulinan ucing sumput nyaéta kaulinan ....",
+      "options": ["Masak", "Pura-pura sare", "Sumput-sumputan", "Ngagambar"],
+      "answer": 2,
+      "explanation": "Ucing sumput nyaéta kaulinan nyumput jeung néangan babaturan."
+    },
+    {
+      "q": "Hemat énergi hartina ....",
+      "options": ["Ngagunakeun énergi sakuana", "Ngagunakeun énergi kalayan bijaksana", "Ngaboroskeun listrik", "Teu maké énergi"],
       "answer": 1,
-      "explanation": "Bola perlu dikontrol agar tidak mudah direbut lawan."
+      "explanation": "Hemat énergi hartina ngagunakeun énergi kalayan bijaksana sarta henteu boros."
     },
     {
-      "q": "Gerakan menangkap bola biasanya dilakukan menggunakan ....",
-      "options": ["Kaki", "Tangan", "Lutut", "Bahu"],
+      "q": "Lamun kaluar ti kamar, lampu kudu ....",
+      "options": ["Dihurungkeun", "Dipeupeuskeun", "Dipareuman", "Ditinggalkeun"],
+      "answer": 2,
+      "explanation": "Lampu kudu dipareuman lamun kamar geus teu dipaké."
+    },
+    {
+      "q": "Énergi listrik dipaké pikeun ....",
+      "options": ["Ngahirupkeun lampu", "Ngumbah ku leungeun", "Melak tangkal", "Ngadamel taneuh"],
+      "answer": 0,
+      "explanation": "Énergi listrik bisa dipaké pikeun ngahirupkeun lampu."
+    },
+    {
+      "q": "Salah sahiji cara ngahémat listrik nyaéta ....",
+      "options": ["Ngahurungkeun TV terus", "Mareuman alat éléktronik lamun teu dipaké", "Membiarkan lampu hurung", "Ngahurungkeun sadaya lampu"],
       "answer": 1,
-      "explanation": "Menangkap bola dilakukan menggunakan kedua tangan."
+      "explanation": "Mareuman alat éléktronik lamun teu dipaké mangrupa cara ngahémat listrik."
     },
     {
-      "q": "Saat menangkap bola, kedua tangan sebaiknya ....",
-      "options": ["Disembunyikan", "Siap menerima bola", "Dimasukkan ke saku", "Diletakkan di belakang badan"],
+      "q": "Cahaya panonpoé bisa dimangpaatkeun pikeun ....",
+      "options": ["Nyaangan rohangan", "Ngahurungkeun televisi langsung", "Ngahirupkeun radio langsung", "Ngagaringkeun cai jadi és"],
+      "answer": 0,
+      "explanation": "Cahaya panonpoé bisa dipaké pikeun nyaangan rohangan dina beurang."
+    },
+    {
+      "q": "Kipas angin maké énergi ....",
+      "options": ["Angin wungkul", "Listrik", "Taneuh", "Keusik"],
       "answer": 1,
-      "explanation": "Kedua tangan harus siap menerima bola agar mudah ditangkap."
+      "explanation": "Kipas angin ngagunakeun énergi listrik pikeun muterkeun baling-balingna."
     },
     {
-      "q": "Permainan sepak bola dimainkan menggunakan ....",
-      "options": ["Bola", "Raket", "Tongkat", "Kok"],
-      "answer": 0,
-      "explanation": "Sepak bola adalah permainan yang menggunakan bola."
-    },
-    {
-      "q": "Pemain sepak bola selain penjaga gawang biasanya memainkan bola dengan ....",
-      "options": ["Tangan", "Kaki", "Siku", "Lutut saja"],
+      "q": "Lamun ngecas HP geus pinuh, urang kudu ....",
+      "options": ["Terus ngecas", "Cabut carjer", "Mésér HP anyar", "Ngahurungkeun TV"],
       "answer": 1,
-      "explanation": "Pemain sepak bola memainkan bola terutama menggunakan kaki."
+      "explanation": "Lamun batré HP geus pinuh, carjer kudu dicabut pikeun ngahémat listrik."
     },
     {
-      "q": "Penjaga gawang dalam sepak bola bertugas ....",
-      "options": ["Menjaga gawang agar tidak kemasukan bola", "Menjadi wasit", "Menendang bola keluar terus", "Menjaga penonton"],
+      "q": "Cai kudu dipaké kalayan ....",
+      "options": ["Boros", "Sembarangan", "Hemat", "Teu puguh"],
+      "answer": 2,
+      "explanation": "Cai kudu dipaké kalayan hemat sarta henteu diboroskeun."
+    },
+    {
+      "q": "Sumber énergi panonpoé disebut ....",
+      "options": ["Énergi surya", "Énergi batu", "Énergi minyak", "Énergi taneuh"],
       "answer": 0,
-      "explanation": "Penjaga gawang bertugas menghalangi bola masuk ke gawang."
+      "explanation": "Énergi anu asalna tina panonpoé disebut énergi surya."
     },
     {
-      "q": "Permainan kasti menggunakan alat berupa ....",
-      "options": ["Raket dan kok", "Tongkat pemukul dan bola kecil", "Sepatu roda", "Bola besar dan gawang"],
+      "q": "Lamun beurang, lampu bisa dipareuman sabab aya ....",
+      "options": ["Cahaya bulan", "Cahaya panonpoé", "Cahaya béntang", "Cahaya lilin"],
       "answer": 1,
-      "explanation": "Permainan kasti menggunakan bola kecil dan tongkat pemukul."
+      "explanation": "Cahaya panonpoé bisa nyaangan rohangan dina waktu beurang."
     },
     {
-      "q": "Gerakan memukul bola kasti menggunakan ....",
-      "options": ["Tongkat pemukul", "Kaki", "Kepala", "Lutut"],
+      "q": "Alat pikeun nyaangan kamar nyaéta ....",
+      "options": ["Lampu", "Korsi", "Méja", "Lemari"],
       "answer": 0,
-      "explanation": "Bola kasti dipukul menggunakan tongkat pemukul."
+      "explanation": "Lampu nyaéta alat anu dipaké pikeun nyaangan kamar."
     },
     {
-      "q": "Sebelum memukul bola kasti, kita harus ....",
-      "options": ["Tidur", "Bersiap memegang alat pemukul", "Berlari ke rumah", "Duduk di tanah"],
+      "q": "Urang kudu ngahémat énergi supaya ....",
+      "options": ["Énergi gancang béak", "Lingkungan leuwih kajaga", "Listrik boros", "Alat gancang ruksak"],
       "answer": 1,
-      "explanation": "Pemain harus bersiap dan memegang alat pemukul dengan benar."
+      "explanation": "Ngahémat énergi bisa mantuan ngajaga lingkungan."
     },
     {
-      "q": "Tujuan memukul bola dalam permainan kasti adalah ....",
-      "options": ["Agar bola melambung atau bergerak jauh", "Agar bola diam", "Agar bola hilang", "Agar tongkat jatuh"],
-      "answer": 0,
-      "explanation": "Memukul bola bertujuan mengarahkan bola agar sulit ditangkap lawan."
-    },
-    {
-      "q": "Saat memukul bola kasti, pandangan mata sebaiknya ke arah ....",
-      "options": ["Langit", "Bola", "Penonton", "Belakang"],
+      "q": "Kecap 'pareuman' dina basa Indonesia hartina ....",
+      "options": ["Nyalakan", "Matikan", "Bersihkan", "Hidupkan"],
       "answer": 1,
-      "explanation": "Mata harus melihat bola agar pukulan tepat sasaran."
+      "explanation": "Kecap 'pareuman' dina basa Indonesia hartina 'matikan'."
     },
     {
-      "q": "Posisi tangan saat memegang alat pemukul kasti adalah ....",
-      "options": ["Memegang dengan kuat dan benar", "Dimasukkan ke saku", "Dibiarkan lemas", "Diletakkan di kepala"],
-      "answer": 0,
-      "explanation": "Alat pemukul harus dipegang dengan kuat dan benar."
+      "q": "Kecap 'ulah boros' hartina ....",
+      "options": ["Jangan hemat", "Jangan bermain", "Jangan boros", "Jangan belajar"],
+      "answer": 2,
+      "explanation": "Kecap 'ulah boros' hartina 'jangan boros'."
     },
     {
-      "q": "Setelah memukul bola kasti, pemain biasanya ....",
-      "options": ["Berlari menuju tiang hinggap", "Duduk saja", "Tidur", "Pulang"],
-      "answer": 0,
-      "explanation": "Setelah memukul bola, pemain berlari menuju tiang hinggap."
-    },
-    {
-      "q": "Gerakan melempar bola termasuk gerakan ....",
-      "options": ["Manipulatif", "Istirahat", "Diam", "Keseimbangan saja"],
-      "answer": 0,
-      "explanation": "Melempar bola merupakan gerakan manipulatif karena melibatkan benda."
-    },
-    {
-      "q": "Gerakan menangkap bola termasuk gerakan ....",
-      "options": ["Manipulatif", "Tidur", "Berjalan", "Duduk"],
-      "answer": 0,
-      "explanation": "Menangkap bola merupakan gerakan manipulatif."
-    },
-    {
-      "q": "Contoh gerakan manipulatif menggunakan bola adalah ....",
-      "options": ["Melempar dan menangkap bola", "Berdiri diam", "Membungkuk tanpa alat", "Berjalan biasa"],
-      "answer": 0,
-      "explanation": "Melempar dan menangkap bola termasuk gerakan manipulatif."
-    },
-    {
-      "q": "Tujuan utama gerakan manipulatif adalah ....",
-      "options": ["Menggerakkan atau mengendalikan benda", "Berdiam diri", "Tidur dengan nyenyak", "Menghindari semua permainan"],
-      "answer": 0,
-      "explanation": "Gerakan manipulatif bertujuan menguasai atau mengendalikan benda."
-    },
-    {
-      "q": "Ketika bermain sepak bola, kita harus ....",
-      "options": ["Bertengkar dengan teman", "Bekerja sama dengan teman", "Mendorong lawan", "Marah-marah"],
+      "q": "Salah sahiji conto ngahémat cai nyaéta ....",
+      "options": ["Ngantepkeun keran muka", "Nutup keran sanggeus dipaké", "Miceun cai bersih", "Mandi lila teuing"],
       "answer": 1,
-      "explanation": "Bekerja sama membuat permainan menjadi lebih baik."
-    },
-    {
-      "q": "Sebelum berolahraga, sebaiknya kita melakukan ....",
-      "options": ["Pemanasan", "Tidur", "Makan sebanyak-banyaknya", "Bermain HP"],
-      "answer": 0,
-      "explanation": "Pemanasan membantu mempersiapkan tubuh sebelum olahraga."
-    },
-    {
-      "q": "Agar permainan berjalan dengan baik, kita harus menaati ....",
-      "options": ["Aturan permainan", "Keinginan sendiri", "Perintah teman saja", "Kemauan lawan"],
-      "answer": 0,
-      "explanation": "Aturan permainan harus ditaati agar permainan berjalan tertib."
-    },
-    {
-      "q": "Setelah selesai berolahraga, sebaiknya kita melakukan ....",
-      "options": ["Pendinginan", "Langsung tidur di lapangan", "Berlari terus", "Bertengkar"],
-      "answer": 0,
-      "explanation": "Pendinginan membantu tubuh kembali rileks setelah berolahraga."
+      "explanation": "Nutup keran sanggeus dipaké mangrupa salah sahiji cara ngahémat cai."
     }
   ]
 };
