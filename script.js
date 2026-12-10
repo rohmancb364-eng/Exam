@@ -39,7 +39,7 @@ function hideModal(id) {
 }
 
 function subjectLabel() {
-  return subject === "ipas" ? "IPAS" : "Bahasa Sunda";
+  return "Bahasa Cirebon";
 }
 
 function getQuestions() {
